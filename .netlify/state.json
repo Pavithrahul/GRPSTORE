@@ -1,0 +1,21 @@
+{
+	"siteId": "e16bbe28-1f18-4bef-9de5-bf89603a4b09",
+	"geolocation": {
+		"data": {
+			"city": "Chennai",
+			"country": {
+				"code": "IN",
+				"name": "India"
+			},
+			"subdivision": {
+				"code": "TN",
+				"name": "Tamil Nadu"
+			},
+			"timezone": "Asia/Kolkata",
+			"latitude": 13.0895,
+			"longitude": 80.2739,
+			"postalCode": "600007"
+		},
+		"timestamp": 1761324106704
+	}
+}
